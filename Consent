@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Orion SMS Alerting Consent</title>
+</head>
+<body>
+  <h1>Orion SMS Alerting - Operational Use</h1>
+  <p>This phone number(s) receive SMS alerts strictly for operational monitoring purposes (e.g., server downtime, system alerts).</p>
+  <p>These messages are <strong>non-marketing</strong>, <strong>non-promotional</strong>, and sent only to authorized personnel who have consented to receive these alerts.</p>
+  <p>This is a testing environment to verify alert delivery after AT&T discontinued their email-to-SMS gateway service.</p>
+  <p>No marketing or advertising content is sent via this number.</p>
+</body>
+</html>
